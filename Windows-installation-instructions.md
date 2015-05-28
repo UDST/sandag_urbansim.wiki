@@ -17,7 +17,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
     b.	    Other versions available at:  https://store.continuum.io/cshop/anaconda/
 
-3.	Download and install Postgres
+**3.**	Download and install Postgres
 
     a.	    http://get.enterprisedb.com/postgresql/postgresql-9.4.2-1-windows-x64.exe
 
@@ -25,7 +25,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
     c.	    Add C:\Program Files\PostgreSQL\9.4\bin to your PATH environmental variable if not already there (edit this if different postgres version used)
 
-4.	Install additional Python dependencies
+**4.**	Install additional Python dependencies
 
     a.	    From command prompt type:
 
@@ -43,7 +43,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
         iii.	From command prompt type, navigate to directory containing downloaded wheel, then type  “pip install psycopg2-2.5.5-cp27-none-win_amd64.whl” to install the downloaded python wheel
 
-5.	Install UrbanSim.  From command prompt type:
+**5.**	Install UrbanSim.  From command prompt type:
 
     a.	    git clone https://github.com/synthicity/urbansim -b sandag
 
@@ -51,7 +51,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
     c.	    python setup.py develop
 
-6.	Install urbansim_defaults.  From command prompt type:
+**6.**	Install urbansim_defaults.  From command prompt type:
 
     a.	    git clone https://github.com/synthicity/urbansim_defaults
 
@@ -61,7 +61,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
     d.	    python setup.py develop
 
-7.	Install spandex.  From command prompt type:
+**7.**	Install spandex.  From command prompt type:
 
     a.	    git clone https://github.com/synthicity/spandex
 
@@ -69,29 +69,29 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
     c.	    python setup.py develop
 
-8.	Get code for the sandag_urbansim project
+**8.**	Get code for the sandag_urbansim project
 
     a.	    git clone https://github.com/synthicity/sandag_urbansim
 
-9.	In your home directory (e.g. on windows C:/users/username), create a ".spandex" directory and in this directory create a text file named "user.cfg".
+**9.**	In your home directory (e.g. on windows C:/users/username), create a ".spandex" directory and in this directory create a text file named "user.cfg".
 
     a.	    Populate text file with postgres database settings.  
 
     b.	     E.g.: see sample at bottom of this wiki page
 
-10.	 If the postgres database specified in the config file doesn't already exist, create it (e.g. use PgAdmin).
+**10.**	 If the postgres database specified in the config file doesn't already exist, create it (e.g. use PgAdmin).
 
-11.	If the input data directory specified in the config file doesn't already exist, create it and populate with the contents of OneDrive.  
+**11.**	If the input data directory specified in the config file doesn't already exist, create it and populate with the contents of OneDrive.  
 
     a.	    In this data directory, also create an 'out' folder-  this is where the data regeneration script output (e.g. the hdf5 file) will go.
 
-12.	If not using an existing sandag.h5 HDF5 file, generate it
+**12.**	If not using an existing sandag.h5 HDF5 file, generate it
 
     a.	    python /sandag_urbansim/scripts/run.py
 
     b.	    If successfully runs, you will see a sandag.h5 exported to the ‘out’ folder within your data directory (i.e. the OneDrive directory that your spandex configuration file points to)
 
-13.	Run a simulation out to 2040
+**13.**	Run a simulation out to 2040
 
     a.	    In the /sandag_urbansim/data directory, in addition to the hdf5 file, you will also need the files/folders contained in:
 
@@ -107,7 +107,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
         iii.	Open Simulation notebook, execute desired cells
 
-14.	Run calibration
+**14.**	Run calibration
 
     a.	    Ensure /sandag_urbansim/data directory is populated per the previous step
 
@@ -119,7 +119,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
         iii.	Open Calibration notebook, edit settings as desired, execute cells
 
-15.	If planning to export data to the Urban Canvas database from this machine, configure pgpass.conf (credentials for exporting to the database)
+**15.**	If planning to export data to the Urban Canvas database from this machine, configure pgpass.conf (credentials for exporting to the database)
 
     a.	    Pgpass.conf is typically located in:  C:\Users\username\AppData\Roaming\postgresql
 
