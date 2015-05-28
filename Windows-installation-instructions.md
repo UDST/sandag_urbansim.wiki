@@ -13,17 +13,17 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
 2.	Download and install 64-bit Python 2.7 Anaconda installer
 
-a.	https://3230d63b5fc54e62148e-c95ac804525aac4b6dba79b00b39d1d3.ssl.cf1.rackcdn.com/Anaconda-2.2.0-Windows-x86_64.exe
+    a.	    https://3230d63b5fc54e62148e-c95ac804525aac4b6dba79b00b39d1d3.ssl.cf1.rackcdn.com/Anaconda-2.2.0-Windows-x86_64.exe
 
-b.	Other versions available at:  https://store.continuum.io/cshop/anaconda/
+    b.	    Other versions available at:  https://store.continuum.io/cshop/anaconda/
 
 3.	Download and install Postgres
 
-a.	http://get.enterprisedb.com/postgresql/postgresql-9.4.2-1-windows-x64.exe
+    a.	    http://get.enterprisedb.com/postgresql/postgresql-9.4.2-1-windows-x64.exe
 
-b.	After installation, use postgres' "Application Stack Builder" to install PostGIS
+    b.	    After installation, use postgres' "Application Stack Builder" to install PostGIS
 
-c.	Add C:\Program Files\PostgreSQL\9.4\bin to your PATH environmental variable if not already there (edit this if different postgres version used)
+    c.	    Add C:\Program Files\PostgreSQL\9.4\bin to your PATH environmental variable if not already there (edit this if different postgres version used)
 
 4.	Install additional Python dependencies
 
