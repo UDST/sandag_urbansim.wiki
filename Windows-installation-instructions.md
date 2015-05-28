@@ -9,7 +9,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
 1.	Download and install Git
 
-a.	https://git-scm.com/downloads
+    a.	    https://git-scm.com/downloads
 
 2.	Download and install 64-bit Python 2.7 Anaconda installer
 
