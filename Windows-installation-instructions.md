@@ -95,7 +95,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
     a.	    In the /sandag_urbansim/data directory, in addition to the hdf5 file, you will also need the files/folders contained in:
 
-        i.	https://dl.dropboxusercontent.com/u/69619688/for_data_dir_sandag_05272015.zip
+        i.	https://dl.dropboxusercontent.com/u/69619688/for_data_dir_sandag_05282015.zip
 
         ii.	Unzip the contents of the above zip file and place in /sandag_urbansim/data alongside sandag.h5 hdf5 file.
 
