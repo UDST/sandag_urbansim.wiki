@@ -27,13 +27,13 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
 4.	Install additional Python dependencies
 
-a.	From command prompt type:
+    a.	    From command prompt type:
 
-i.	conda install gdal
+        i.	conda install gdal
 
-ii.	conda install sqlalchemy=0.8.0
+        ii.	conda install sqlalchemy=0.8.0
 
-iii.	pip install pandana GeoAlchemy2
+        iii.	pip install pandana GeoAlchemy2
 
 b.	Download wheel for psycopg2
 
