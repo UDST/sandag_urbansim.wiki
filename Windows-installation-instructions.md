@@ -6,6 +6,7 @@ This document lists the Windows installation steps for the proof-of-concept Subr
 The model runs best on a computer with a 64-bit operating system and at least 16GB of RAM.  
 
 **Steps**
+
 1.	Download and install Git
 a.	https://git-scm.com/downloads
 2.	Download and install 64-bit Python 2.7 Anaconda installer
