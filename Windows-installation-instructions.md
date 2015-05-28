@@ -7,7 +7,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
 **Steps**
 
-1.	Download and install Git
+**1.**	Download and install Git
 
     a.	    https://git-scm.com/downloads
 
@@ -129,7 +129,10 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
 
 
+***
+
 **Sample config file (user.cfg)**
+
 `[database]`
 
 `database = sandag`
