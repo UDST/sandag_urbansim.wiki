@@ -31,7 +31,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
         i.	conda install gdal
 
-        ii.	conda install sqlalchemy=0.8.0
+        ii.	conda install sqlalchemy=0.9.9
 
         iii.	pip install pandana GeoAlchemy2
 
