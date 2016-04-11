@@ -45,7 +45,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
 **5.**	Install UrbanSim.  From command prompt type:
 
-    a.	    git clone https://github.com/synthicity/urbansim -b sandag
+    a.	    git clone https://github.com/sandag/urbansim -b sandag
 
     b.	    cd urbansim
 
@@ -53,7 +53,7 @@ The model runs best on a computer with a 64-bit operating system and at least 16
 
 **6.**	Install urbansim_defaults.  From command prompt type:
 
-    a.	    git clone https://github.com/synthicity/urbansim_defaults
+    a.	    git clone https://github.com/sandag/urbansim_defaults
 
     b.	    cd urbansim_defaults
 
